@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+* { border-radius: 0 !important; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background-color: #121415;
+  color: #e2e2e3;
+  font-family: "Sora", sans-serif;
+  overflow-x: hidden;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #121415; }
+::-webkit-scrollbar-thumb { background: #FF3E1D; }
+
+.text-glow {
+  text-shadow: 0 0 40px rgba(255,62,29,0.55), 0 0 80px rgba(255,62,29,0.2);
+}
+.red-glow { box-shadow: 0 0 24px rgba(255,62,29,0.45); }
+.btn-3d {
+  box-shadow: 0 4px 0 #8e1300;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+.btn-3d:active { transform: translateY(3px); box-shadow: 0 1px 0 #8e1300; }
